@@ -9,6 +9,18 @@ The envelope wire format is versioned separately by `meta.schema_version`
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-09
+
+MINOR. The envelope stays at `schema_version: 1`.
+
+### Changed
+
+- **Core `babelqueue-core` 1.15.0 -> 1.17.0 (ADR-0045).** A body carrying an unpaired UTF-16 surrogate escape (for example `{"data":{"a":"\ud800"}}`) is now rejected by the core decoder, so it takes the poison route (ADR-0037 decision 2): the handler is never called; with a dead-letter sender the ADR-0035 record is written and the message completed, without one it is abandoned (left to `MaxDeliveryCount`). Previously such a body was accepted and its surrogate re-encoded as `?`.
+
+### Tests
+
+- Vendored conformance suite bumped 1.8.0 to 1.13.0 (CI pin included); the runner is unchanged and passes against it.
+
 ## [1.2.0] - 2026-11-03
 
 ### Added
