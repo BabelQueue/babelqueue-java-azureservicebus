@@ -1,5 +1,7 @@
 # BabelQueue — Azure Service Bus (Java)
 
+BabelQueue is an open-source, broker-agnostic message standard and SDK family that lets PHP (Laravel, Symfony), Python, Go, Node.js, Java and .NET services, plus Rust in a 0.x preview, exchange queue jobs over one strict, versioned JSON envelope on brokers you already run, such as Redis, RabbitMQ or Kafka, with no PHP `serialize()` on the wire. Documentation: [babelqueue.com](https://babelqueue.com).
+
 `com.babelqueue:babelqueue-azure-servicebus` — an Azure Service Bus transport for
 [BabelQueue](https://babelqueue.com), built on `azure-messaging-servicebus` and the
 framework-agnostic [`babelqueue-core`](https://github.com/BabelQueue/babelqueue-java).
@@ -15,7 +17,7 @@ propagation) as the .NET, Python, Go and Node SDKs. Implements
 <dependency>
   <groupId>com.babelqueue</groupId>
   <artifactId>babelqueue-azure-servicebus</artifactId>
-  <version>1.2.0</version>
+  <version>1.3.1</version>
 </dependency>
 ```
 
