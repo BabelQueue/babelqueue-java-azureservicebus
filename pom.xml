@@ -6,14 +6,11 @@
 
     <groupId>com.babelqueue</groupId>
     <artifactId>babelqueue-azure-servicebus</artifactId>
-    <version>1.3.0</version>
+    <version>1.3.1</version>
     <packaging>jar</packaging>
 
     <name>BabelQueue Azure Service Bus</name>
-    <description>
-        Azure Service Bus transport for BabelQueue — a canonical-envelope publisher and a
-        URN-routed consumer over azure-messaging-servicebus, on the framework-agnostic core.
-    </description>
+    <description>BabelQueue: cross-language queue jobs over one strict, versioned JSON envelope, no PHP serialize() — Azure Service Bus transport for Java.</description>
     <url>https://babelqueue.com</url>
     <inceptionYear>2026</inceptionYear>
 
